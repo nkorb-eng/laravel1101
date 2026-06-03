@@ -221,7 +221,7 @@
     <header class="border-bottom lh-1 py-3">
         <div class="row flex-nowrap justify-content-between align-items-center">
           <div class="col-4 pt-1">
-            <a class="link-secondary" href="#">Subscribe</a>
+            <a class="link-secondary" href="/dashboard">dashboard</a>
           </div>
           <div class="col-4 text-center">
             <a
@@ -270,7 +270,7 @@
       <div class="nav-scroller py-1 mb-3 border-bottom">
         <nav class="nav nav-underline justify-content-between">
           <a class="nav-item nav-link link-body-emphasis active" href="/">Home</a>
-          <a class="nav-item nav-link link-body-emphasis" href="/us">U.S.</a>
+          <a class="nav-item nav-link link-body-emphasis" href="/dashboard">U.S.</a>
           <a class="nav-item nav-link link-body-emphasis" href="#">Technology</a>
           <a class="nav-item nav-link link-body-emphasis" href="#">Design</a>
           <a class="nav-item nav-link link-body-emphasis" href="#">Culture</a>
